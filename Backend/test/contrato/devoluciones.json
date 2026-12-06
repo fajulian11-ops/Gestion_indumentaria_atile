@@ -1,0 +1,22 @@
+[
+  {
+    "id": 2,
+    "fecha": "16/11 · 16:40",
+    "tipo": "Cambio",
+    "ventaId": 109,
+    "ventaCodigo": "V-0109",
+    "detalle": "Vestido midi S Verde → M Verde",
+    "importe": 0,
+    "responsable": "Dueña 1"
+  },
+  {
+    "id": 1,
+    "fecha": "16/11 · 14:12",
+    "tipo": "Devolución",
+    "ventaId": 110,
+    "ventaCodigo": "V-0110",
+    "detalle": "Buzo canguro M Gris x1",
+    "importe": 39000,
+    "responsable": "Dueña 1"
+  }
+]

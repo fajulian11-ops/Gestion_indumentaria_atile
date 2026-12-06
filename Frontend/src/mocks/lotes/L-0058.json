@@ -1,0 +1,28 @@
+{
+  "id": "L-0058",
+  "fecha": "16/11",
+  "producto": "Remera lisa",
+  "talle": "M",
+  "color": "Crudo",
+  "proveedor": "Proveedor A",
+  "cantidad": 10,
+  "mayorista": 8000,
+  "gastosPorUnidad": 314,
+  "costoReal": 8314,
+  "quedan": 7,
+  "inversion": 83140,
+  "recaudado": 42000,
+  "ganancia": 0,
+  "recuperadoEn": null,
+  "responsable": "Dueña 1",
+  "ventas": [
+    {
+      "fecha": "17/11 · 11:42",
+      "codigoVenta": "V-0112",
+      "cantidad": 3,
+      "importe": 42000,
+      "responsable": "Dueña 1"
+    }
+  ],
+  "devoluciones": []
+}

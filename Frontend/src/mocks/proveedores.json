@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Proveedor A",
+    "telefono": "381 555-0101",
+    "ciudad": "Buenos Aires",
+    "compras": 2,
+    "ultimaCompra": "14/11/2026",
+    "totalComprado": 613000
+  },
+  {
+    "id": 2,
+    "nombre": "Textil Norte",
+    "telefono": "381 555-0102",
+    "ciudad": "San Miguel de Tucumán",
+    "compras": 1,
+    "ultimaCompra": "29/10/2026",
+    "totalComprado": 283000
+  }
+]

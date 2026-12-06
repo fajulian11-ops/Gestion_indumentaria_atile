@@ -1,0 +1,86 @@
+[
+  {
+    "id": 3,
+    "fecha": "14/11/2026",
+    "proveedorId": 1,
+    "proveedor": "Proveedor A",
+    "envio": 12000,
+    "otrosGastos": 0,
+    "items": [
+      {
+        "producto": "Remera lisa",
+        "talle": "L",
+        "color": "Crudo",
+        "cantidad": 20,
+        "precio": 8000
+      },
+      {
+        "producto": "Jean recto",
+        "talle": "38",
+        "color": "Azul",
+        "cantidad": 10,
+        "precio": 19000
+      },
+      {
+        "producto": "Short de lino",
+        "talle": "M",
+        "color": "Crudo",
+        "cantidad": 20,
+        "precio": 9000
+      }
+    ],
+    "subtotal": 530000,
+    "total": 542000,
+    "cantidadPrendas": 50,
+    "responsable": "Dueña 1"
+  },
+  {
+    "id": 2,
+    "fecha": "29/10/2026",
+    "proveedorId": 2,
+    "proveedor": "Textil Norte",
+    "envio": 18000,
+    "otrosGastos": 0,
+    "items": [
+      {
+        "producto": "Remera lisa",
+        "talle": "M",
+        "color": "Crudo",
+        "cantidad": 10,
+        "precio": 7500
+      },
+      {
+        "producto": "Jean recto",
+        "talle": "38",
+        "color": "Azul",
+        "cantidad": 10,
+        "precio": 19000
+      }
+    ],
+    "subtotal": 265000,
+    "total": 283000,
+    "cantidadPrendas": 20,
+    "responsable": "Dueña 2"
+  },
+  {
+    "id": 1,
+    "fecha": "12/10/2026",
+    "proveedorId": 1,
+    "proveedor": "Proveedor A",
+    "envio": 6000,
+    "otrosGastos": 0,
+    "items": [
+      {
+        "producto": "Remera lisa",
+        "talle": "M",
+        "color": "Crudo",
+        "cantidad": 10,
+        "precio": 6500
+      }
+    ],
+    "subtotal": 65000,
+    "total": 71000,
+    "cantidadPrendas": 10,
+    "responsable": "Dueña 1"
+  }
+]

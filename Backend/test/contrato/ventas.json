@@ -1,0 +1,174 @@
+[
+  {
+    "id": 112,
+    "codigo": "V-0112",
+    "fecha": "17/11 · 11:42",
+    "fechaISO": "2026-11-17",
+    "items": [
+      {
+        "id": 1121,
+        "varianteId": 102,
+        "producto": "Remera lisa",
+        "talle": "M",
+        "color": "Negro",
+        "cantidad": 2,
+        "precio": 14000,
+        "devolubles": 2
+      }
+    ],
+    "subtotal": 28000,
+    "descuento": 0,
+    "total": 28000,
+    "medioPago": "Efectivo",
+    "nota": "Bolsa 14 · deja seña",
+    "clienta": "Lucía Pérez",
+    "turno": "Tarde",
+    "responsable": "Dueña 1",
+    "pagado": 10000,
+    "saldo": 18000,
+    "retiroPendiente": true,
+    "entregadaEn": null,
+    "envioId": null,
+    "pagos": [
+      {
+        "id": 1121,
+        "fecha": "17/11 · 11:42",
+        "monto": 10000,
+        "medioPago": "Efectivo",
+        "concepto": "Seña",
+        "responsable": "Dueña 1"
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "codigo": "V-0111",
+    "fecha": "17/11 · 10:15",
+    "fechaISO": "2026-11-17",
+    "items": [
+      {
+        "id": 1111,
+        "varianteId": 201,
+        "producto": "Jean recto",
+        "talle": "38",
+        "color": "Azul",
+        "cantidad": 1,
+        "precio": 42500,
+        "devolubles": 1
+      }
+    ],
+    "subtotal": 42500,
+    "descuento": 0,
+    "total": 42500,
+    "medioPago": "Transferencia",
+    "nota": "",
+    "clienta": "Marcela",
+    "turno": "Mañana",
+    "responsable": "Dueña 1",
+    "pagado": 42500,
+    "saldo": 0,
+    "retiroPendiente": true,
+    "entregadaEn": null,
+    "envioId": null,
+    "pagos": [
+      {
+        "id": 1111,
+        "fecha": "17/11 · 10:15",
+        "monto": 42500,
+        "medioPago": "Transferencia",
+        "concepto": "Pago",
+        "responsable": "Dueña 1"
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "codigo": "V-0110",
+    "fecha": "16/11 · 19:02",
+    "fechaISO": "2026-11-16",
+    "items": [
+      {
+        "id": 1101,
+        "varianteId": 601,
+        "producto": "Buzo canguro",
+        "talle": "M",
+        "color": "Gris",
+        "cantidad": 1,
+        "precio": 39000,
+        "devolubles": 0
+      }
+    ],
+    "subtotal": 39000,
+    "descuento": 0,
+    "total": 39000,
+    "medioPago": "Tarjeta",
+    "nota": "",
+    "clienta": "",
+    "turno": "Tarde",
+    "responsable": "Dueña 1",
+    "pagado": 39000,
+    "saldo": 0,
+    "retiroPendiente": false,
+    "entregadaEn": null,
+    "envioId": null,
+    "pagos": [
+      {
+        "id": 1101,
+        "fecha": "16/11 · 19:02",
+        "monto": 39000,
+        "medioPago": "Tarjeta",
+        "concepto": "Pago",
+        "responsable": "Dueña 1"
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "codigo": "V-0109",
+    "fecha": "15/11 · 18:20",
+    "fechaISO": "2026-11-15",
+    "items": [
+      {
+        "id": 1091,
+        "varianteId": 401,
+        "producto": "Vestido midi",
+        "talle": "S",
+        "color": "Verde",
+        "cantidad": 1,
+        "precio": 36000,
+        "devolubles": 0
+      }
+    ],
+    "subtotal": 36000,
+    "descuento": 0,
+    "total": 36000,
+    "medioPago": "Efectivo",
+    "nota": "",
+    "clienta": "Sofi",
+    "turno": "Tarde",
+    "responsable": "Dueña 1",
+    "pagado": 36000,
+    "saldo": 0,
+    "retiroPendiente": false,
+    "entregadaEn": "17/11 · 17:30",
+    "envioId": null,
+    "pagos": [
+      {
+        "id": 1091,
+        "fecha": "15/11 · 18:20",
+        "monto": 20000,
+        "medioPago": "Efectivo",
+        "concepto": "Seña",
+        "responsable": "Dueña 1"
+      },
+      {
+        "id": 1092,
+        "fecha": "17/11 · 17:28",
+        "monto": 16000,
+        "medioPago": "Efectivo",
+        "concepto": "Saldo",
+        "responsable": "Dueña 1"
+      }
+    ]
+  }
+]

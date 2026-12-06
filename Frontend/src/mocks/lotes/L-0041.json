@@ -1,0 +1,35 @@
+{
+  "id": "L-0041",
+  "fecha": "29/10",
+  "producto": "Remera lisa",
+  "talle": "M",
+  "color": "Crudo",
+  "proveedor": "Textil Norte",
+  "cantidad": 10,
+  "mayorista": 7500,
+  "gastosPorUnidad": 300,
+  "costoReal": 7800,
+  "quedan": 0,
+  "inversion": 78000,
+  "recaudado": 135000,
+  "ganancia": 57000,
+  "recuperadoEn": "20/11/2026",
+  "responsable": "Dueña 2",
+  "ventas": [
+    {
+      "fecha": "02/11 · 17:20",
+      "codigoVenta": "V-0098",
+      "cantidad": 6,
+      "importe": 81000,
+      "responsable": "Dueña 1"
+    },
+    {
+      "fecha": "09/11 · 11:05",
+      "codigoVenta": "V-0104",
+      "cantidad": 4,
+      "importe": 54000,
+      "responsable": "Dueña 2"
+    }
+  ],
+  "devoluciones": []
+}

@@ -1,0 +1,8 @@
+{
+  "stockMinimo": 3,
+  "recargo": 100,
+  "responsables": [
+    "Dueña 1",
+    "Dueña 2"
+  ]
+}

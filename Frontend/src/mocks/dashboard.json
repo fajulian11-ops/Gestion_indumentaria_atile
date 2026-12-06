@@ -1,0 +1,126 @@
+{
+  "indicadores": [
+    {
+      "etiqueta": "Productos en stock",
+      "valor": 105,
+      "formato": "unidades",
+      "detalle": "23 variantes activas"
+    },
+    {
+      "etiqueta": "Ventas de hoy",
+      "valor": 86500,
+      "formato": "pesos",
+      "detalle": "5 operaciones"
+    },
+    {
+      "etiqueta": "Ventas del mes",
+      "valor": 1420000,
+      "formato": "pesos",
+      "detalle": "noviembre"
+    },
+    {
+      "etiqueta": "Ganancia real estimada",
+      "valor": 410000,
+      "formato": "pesos",
+      "detalle": "después de recuperar cada lote",
+      "destacado": true
+    }
+  ],
+  "ventasSemana": [
+    {
+      "dia": "Mié",
+      "monto": 54000,
+      "hoy": false
+    },
+    {
+      "dia": "Jue",
+      "monto": 74000,
+      "hoy": false
+    },
+    {
+      "dia": "Vie",
+      "monto": 46000,
+      "hoy": false
+    },
+    {
+      "dia": "Sáb",
+      "monto": 108000,
+      "hoy": false
+    },
+    {
+      "dia": "Dom",
+      "monto": 36000,
+      "hoy": false
+    },
+    {
+      "dia": "Lun",
+      "monto": 66000,
+      "hoy": false
+    },
+    {
+      "dia": "Hoy",
+      "monto": 86500,
+      "hoy": true
+    }
+  ],
+  "alertasStock": [
+    {
+      "prenda": "Vestido midi · S · Verde",
+      "unidades": 0
+    },
+    {
+      "prenda": "Jean recto · 40 · Azul",
+      "unidades": 1
+    },
+    {
+      "prenda": "Remera lisa · M · Negro",
+      "unidades": 2
+    },
+    {
+      "prenda": "Campera liviana · S · Verde",
+      "unidades": 2
+    }
+  ],
+  "ultimosMovimientos": [
+    {
+      "id": 9,
+      "fecha": "17/11 · 11:42",
+      "tipo": "Venta",
+      "detalle": "Remera lisa M Negro x2",
+      "responsable": "Dueña 1",
+      "importe": 28000
+    },
+    {
+      "id": 8,
+      "fecha": "17/11 · 10:30",
+      "tipo": "Precio",
+      "detalle": "Jean recto: $ 40.000 → $ 42.500",
+      "responsable": "Dueña 2",
+      "importe": null
+    },
+    {
+      "id": 7,
+      "fecha": "16/11 · 17:30",
+      "tipo": "Compra",
+      "detalle": "Proveedor A · 3 lotes",
+      "responsable": "Dueña 2",
+      "importe": 310000
+    },
+    {
+      "id": 6,
+      "fecha": "16/11 · 16:40",
+      "tipo": "Cambio",
+      "detalle": "Vestido midi S Verde → M Verde",
+      "responsable": "Dueña 1",
+      "importe": 0
+    },
+    {
+      "id": 5,
+      "fecha": "16/11 · 14:12",
+      "tipo": "Devolución",
+      "detalle": "Buzo canguro M Gris x1 · vuelve a stock",
+      "responsable": "Dueña 1",
+      "importe": -39000
+    }
+  ]
+}

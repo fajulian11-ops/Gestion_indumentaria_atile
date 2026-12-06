@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Negro",
+    "hex": "#1f1b1a",
+    "usos": 8
+  },
+  {
+    "id": 2,
+    "nombre": "Crudo",
+    "hex": "#f1ede6",
+    "usos": 4
+  },
+  {
+    "id": 3,
+    "nombre": "Blanco",
+    "hex": "#ffffff",
+    "usos": 0
+  },
+  {
+    "id": 4,
+    "nombre": "Gris",
+    "hex": "#8a8d91",
+    "usos": 2
+  },
+  {
+    "id": 5,
+    "nombre": "Beige",
+    "hex": "#cdb99a",
+    "usos": 3
+  },
+  {
+    "id": 6,
+    "nombre": "Verde",
+    "hex": "#6c8a6b",
+    "usos": 4
+  },
+  {
+    "id": 7,
+    "nombre": "Azul",
+    "hex": "#2f4e7a",
+    "usos": 3
+  },
+  {
+    "id": 8,
+    "nombre": "Rojo",
+    "hex": "#a63d40",
+    "usos": 0
+  }
+]

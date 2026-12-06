@@ -1,0 +1,35 @@
+{
+  "id": "L-0027",
+  "fecha": "12/10",
+  "producto": "Remera lisa",
+  "talle": "M",
+  "color": "Crudo",
+  "proveedor": "Proveedor A",
+  "cantidad": 10,
+  "mayorista": 6500,
+  "gastosPorUnidad": 260,
+  "costoReal": 6760,
+  "quedan": 0,
+  "inversion": 67600,
+  "recaudado": 130000,
+  "ganancia": 62400,
+  "recuperadoEn": "03/11/2026",
+  "responsable": "Dueña 1",
+  "ventas": [
+    {
+      "fecha": "20/10 · 18:40",
+      "codigoVenta": "V-0071",
+      "cantidad": 7,
+      "importe": 91000,
+      "responsable": "Dueña 1"
+    },
+    {
+      "fecha": "27/10 · 12:15",
+      "codigoVenta": "V-0086",
+      "cantidad": 3,
+      "importe": 39000,
+      "responsable": "Dueña 2"
+    }
+  ],
+  "devoluciones": []
+}

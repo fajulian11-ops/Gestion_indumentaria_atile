@@ -1,0 +1,355 @@
+[
+  {
+    "id": 1,
+    "codigo": "REM-001",
+    "nombre": "Remera lisa",
+    "categoria": "Remeras",
+    "descripcion": "Algodón peinado, corte regular. Cuello redondo.",
+    "precio": 14000,
+    "precioCambiadoPor": "Dueña 1",
+    "precioCambiadoEn": "16/11 · 10:12",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": "2026-11-17T14:42:00.000Z",
+    "vendidas30": 9,
+    "variantes": [
+      {
+        "id": 101,
+        "talle": "S",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 4,
+        "estado": "normal"
+      },
+      {
+        "id": 102,
+        "talle": "M",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 2,
+        "estado": "bajo"
+      },
+      {
+        "id": 103,
+        "talle": "M",
+        "color": "Crudo",
+        "hex": "#f1ede6",
+        "stock": 7,
+        "estado": "normal"
+      },
+      {
+        "id": 104,
+        "talle": "L",
+        "color": "Crudo",
+        "hex": "#f1ede6",
+        "stock": 5,
+        "estado": "normal"
+      },
+      {
+        "id": 105,
+        "talle": "L",
+        "color": "Verde",
+        "hex": "#6c8a6b",
+        "stock": 6,
+        "estado": "normal"
+      }
+    ],
+    "costos": {
+      "costoReal": 8314,
+      "recomendado": 16628,
+      "recargoPct": 68,
+      "margenPct": 41,
+      "bajoRecomendado": true
+    }
+  },
+  {
+    "id": 2,
+    "codigo": "JEA-001",
+    "nombre": "Jean recto",
+    "categoria": "Pantalones",
+    "descripcion": "Denim rígido, tiro medio y pierna recta.",
+    "precio": 42500,
+    "precioCambiadoPor": "Dueña 2",
+    "precioCambiadoEn": "14/11 · 18:40",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": "2026-11-17T13:15:00.000Z",
+    "vendidas30": 3,
+    "variantes": [
+      {
+        "id": 201,
+        "talle": "38",
+        "color": "Azul",
+        "hex": "#2f4e7a",
+        "stock": 9,
+        "estado": "normal"
+      },
+      {
+        "id": 202,
+        "talle": "40",
+        "color": "Azul",
+        "hex": "#2f4e7a",
+        "stock": 1,
+        "estado": "bajo"
+      },
+      {
+        "id": 203,
+        "talle": "42",
+        "color": "Azul",
+        "hex": "#2f4e7a",
+        "stock": 5,
+        "estado": "normal"
+      },
+      {
+        "id": 204,
+        "talle": "38",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 4,
+        "estado": "normal"
+      }
+    ],
+    "costos": {
+      "costoReal": 19380,
+      "recomendado": 38760,
+      "recargoPct": 119,
+      "margenPct": 54,
+      "bajoRecomendado": false
+    }
+  },
+  {
+    "id": 3,
+    "codigo": "CAM-001",
+    "nombre": "Campera liviana",
+    "categoria": "Abrigos",
+    "descripcion": "Campera de media estación con cierre y bolsillos.",
+    "precio": 58000,
+    "precioCambiadoPor": "Dueña 1",
+    "precioCambiadoEn": "10/11 · 09:30",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": null,
+    "vendidas30": 0,
+    "variantes": [
+      {
+        "id": 301,
+        "talle": "L",
+        "color": "Beige",
+        "hex": "#cdb99a",
+        "stock": 3,
+        "estado": "bajo"
+      },
+      {
+        "id": 302,
+        "talle": "M",
+        "color": "Beige",
+        "hex": "#cdb99a",
+        "stock": 5,
+        "estado": "normal"
+      },
+      {
+        "id": 303,
+        "talle": "L",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 4,
+        "estado": "normal"
+      },
+      {
+        "id": 304,
+        "talle": "S",
+        "color": "Verde",
+        "hex": "#6c8a6b",
+        "stock": 2,
+        "estado": "bajo"
+      }
+    ],
+    "costos": {
+      "costoReal": 26000,
+      "recomendado": 52000,
+      "recargoPct": 123,
+      "margenPct": 55,
+      "bajoRecomendado": false
+    }
+  },
+  {
+    "id": 4,
+    "codigo": "VES-001",
+    "nombre": "Vestido midi",
+    "categoria": "Vestidos",
+    "descripcion": "Vestido largo al medio, tela fluida y cintura marcada.",
+    "precio": 36000,
+    "precioCambiadoPor": "Dueña 1",
+    "precioCambiadoEn": "03/11 · 12:05",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": null,
+    "vendidas30": 0,
+    "variantes": [
+      {
+        "id": 401,
+        "talle": "S",
+        "color": "Verde",
+        "hex": "#6c8a6b",
+        "stock": 0,
+        "estado": "sin"
+      },
+      {
+        "id": 402,
+        "talle": "M",
+        "color": "Verde",
+        "hex": "#6c8a6b",
+        "stock": 3,
+        "estado": "bajo"
+      },
+      {
+        "id": 403,
+        "talle": "M",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 4,
+        "estado": "normal"
+      }
+    ],
+    "costos": {
+      "costoReal": 15500,
+      "recomendado": 31000,
+      "recargoPct": 132,
+      "margenPct": 57,
+      "bajoRecomendado": false
+    }
+  },
+  {
+    "id": 5,
+    "codigo": "SHO-001",
+    "nombre": "Short de lino",
+    "categoria": "Shorts",
+    "descripcion": "Short fresco de lino con cintura elástica.",
+    "precio": 24000,
+    "precioCambiadoPor": "Dueña 2",
+    "precioCambiadoEn": "16/11 · 10:12",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": null,
+    "vendidas30": 0,
+    "variantes": [
+      {
+        "id": 501,
+        "talle": "M",
+        "color": "Crudo",
+        "hex": "#f1ede6",
+        "stock": 6,
+        "estado": "normal"
+      },
+      {
+        "id": 502,
+        "talle": "L",
+        "color": "Crudo",
+        "hex": "#f1ede6",
+        "stock": 4,
+        "estado": "normal"
+      },
+      {
+        "id": 503,
+        "talle": "M",
+        "color": "Beige",
+        "hex": "#cdb99a",
+        "stock": 3,
+        "estado": "bajo"
+      }
+    ],
+    "costos": {
+      "costoReal": 11000,
+      "recomendado": 22000,
+      "recargoPct": 118,
+      "margenPct": 54,
+      "bajoRecomendado": false
+    }
+  },
+  {
+    "id": 6,
+    "codigo": "BUZ-001",
+    "nombre": "Buzo canguro",
+    "categoria": "Buzos",
+    "descripcion": "Buzo de friza con capucha y bolsillo frontal.",
+    "precio": 39000,
+    "precioCambiadoPor": "Dueña 1",
+    "precioCambiadoEn": "14/11 · 18:40",
+    "activo": true,
+    "foto": null,
+    "ultimaVenta": null,
+    "vendidas30": 0,
+    "variantes": [
+      {
+        "id": 601,
+        "talle": "M",
+        "color": "Gris",
+        "hex": "#8a8d91",
+        "stock": 12,
+        "estado": "normal"
+      },
+      {
+        "id": 602,
+        "talle": "L",
+        "color": "Gris",
+        "hex": "#8a8d91",
+        "stock": 8,
+        "estado": "normal"
+      },
+      {
+        "id": 603,
+        "talle": "M",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 5,
+        "estado": "normal"
+      },
+      {
+        "id": 604,
+        "talle": "L",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 3,
+        "estado": "bajo"
+      }
+    ],
+    "costos": {
+      "costoReal": 17000,
+      "recomendado": 34000,
+      "recargoPct": 129,
+      "margenPct": 56,
+      "bajoRecomendado": false
+    }
+  },
+  {
+    "id": 7,
+    "codigo": "POL-001",
+    "nombre": "Pollera plisada",
+    "categoria": "Faldas",
+    "descripcion": "Pollera plisada de largo medio.",
+    "precio": 28000,
+    "precioCambiadoPor": "Dueña 1",
+    "precioCambiadoEn": "10/11 · 09:30",
+    "activo": false,
+    "foto": null,
+    "ultimaVenta": null,
+    "vendidas30": 0,
+    "variantes": [
+      {
+        "id": 701,
+        "talle": "S",
+        "color": "Negro",
+        "hex": "#1f1b1a",
+        "stock": 2,
+        "estado": "bajo"
+      }
+    ],
+    "costos": {
+      "costoReal": 12000,
+      "recomendado": 24000,
+      "recargoPct": 133,
+      "margenPct": 57,
+      "bajoRecomendado": false
+    }
+  }
+]

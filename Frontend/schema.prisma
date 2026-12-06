@@ -1,0 +1,139 @@
+// Sistema de stock de ropa: modelo basado en lotes.
+// Lote = una prenda con su nombre (ej. "Pollera Alexa") que ingresa en un envío. Cada prenda
+// recupera su costo por separado; si dos modelos deben contar juntos, se les pone el mismo nombre.
+// No hay "tipo de prenda": el nombre ya lo dice (Pollera Mini, Pantalón Cargo).
+//
+// Se calculan al leer (no se guardan), así que corregir un dato nunca deja nada desfasado:
+// - costo del envío = freight + packaging + handling; por prenda = costo del envío ÷ prendas del envío
+// - costo del lote = Σ(unitCost × initialQty) + costo por prenda × prendas del lote
+// - stock de una variante = initialQty − Σ(quantity − unidades devueltas en cambios)
+// - recuperado, ganancia del lote y ganancia mensual = desde SaleItem
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Wholesaler {
+  id        Int        @id @default(autoincrement())
+  name      String     @unique
+  contact   String?
+  carrier   String? // transporte que usa (Andreani u otro)
+  createdAt DateTime   @default(now())
+  shipments Shipment[]
+}
+
+// Un envío por mayorista. Su costo se reparte parejo entre todas las prendas.
+model Shipment {
+  id           Int        @id @default(autoincrement())
+  wholesalerId Int
+  wholesaler   Wholesaler @relation(fields: [wholesalerId], references: [id])
+  date         DateTime
+  freight      Decimal    @db.Decimal(12, 2) // flete
+  packaging    Decimal    @default(0) @db.Decimal(12, 2) // embalaje
+  handling     Decimal    @default(0) @db.Decimal(12, 2) // traslado al transporte
+  lots         Lot[]
+  createdAt    DateTime   @default(now())
+
+  @@index([wholesalerId])
+  @@index([date])
+}
+
+// Cada lote tiene su propio costo: si repone la misma prenda es un lote nuevo.
+model Lot {
+  id           Int            @id @default(autoincrement())
+  shipmentId   Int
+  shipment     Shipment       @relation(fields: [shipmentId], references: [id])
+  name         String // ej: "Pollera Alexa"
+  archived     Boolean        @default(false) // oculta en Stock y Ventas; sus ventas siguen contando
+  salePrice    Decimal        @db.Decimal(12, 2) // precio de venta actual (lo pone ella)
+  createdAt    DateTime       @default(now())
+  variants     LotVariant[]
+  saleItems    SaleItem[]
+  priceHistory PriceHistory[]
+
+  @@index([shipmentId])
+}
+
+// Color + talle dentro de un lote.
+model LotVariant {
+  id         Int        @id @default(autoincrement())
+  lotId      Int
+  lot        Lot        @relation(fields: [lotId], references: [id])
+  color      String
+  size       String // XS, S, M, L, XL, Talle Único, Talle 1, Talle 2 o Talle 3 (lista definida; la valida la app)
+  unitCost   Decimal    @db.Decimal(12, 2) // costo del mayorista por prenda
+  initialQty Int // cantidad que ingresó
+  saleItems  SaleItem[]
+
+  @@unique([lotId, color, size])
+}
+
+enum PaymentStatus {
+  PAID // pagado
+  PENDING // pendiente: falta cobrar parte o todo (el monto lo escribe ella)
+}
+
+enum SaleType {
+  SALE // venta común
+  EXCHANGE // cambio (hasta 2 días hábiles): se anula la venta de la prenda devuelta y se vende(n) otra(s)
+}
+
+model Sale {
+  id               Int        @id @default(autoincrement())
+  date             DateTime
+  type             SaleType   @default(SALE)
+  status           PaymentStatus @default(PAID)
+  pendingAmount    Decimal?   @db.Decimal(12, 2) // lo que falta cobrar; solo si status = PENDING, lo escribe ella
+  // Solo en cambios: la venta original que se anula y cuántas unidades se devuelven.
+  // Esas unidades dejan de contar como vendidas en la fecha de la venta ORIGINAL
+  // (técnicamente no se vendieron) y vuelven al stock. Las prendas que se lleva
+  // son items normales de esta venta, con el precio que ella decida (no tiene que coincidir).
+  originalItemId   Int?
+  originalItem     SaleItem?  @relation("ExchangedItem", fields: [originalItemId], references: [id])
+  returnedQuantity Int?
+  items            SaleItem[]
+  createdAt        DateTime   @default(now())
+
+  @@index([date])
+}
+
+// Cada ítem apunta al lote del que salió (por defecto, el más viejo con stock).
+// Lo recuperado, la ganancia del lote y la ganancia mensual se calculan con estas filas.
+model SaleItem {
+  id           Int        @id @default(autoincrement())
+  saleId       Int
+  sale         Sale       @relation(fields: [saleId], references: [id])
+  lotId        Int // debe coincidir con el lote de la variante
+  lot          Lot        @relation(fields: [lotId], references: [id])
+  lotVariantId Int
+  lotVariant   LotVariant @relation(fields: [lotVariantId], references: [id])
+  // Vendido efectivo = quantity - suma de returnedQuantity de los cambios que lo anularon.
+  // El cambio solo se permite hasta 2 días hábiles después de la venta (lo valida el servicio).
+  quantity     Int
+  unitPrice    Decimal    @db.Decimal(12, 2) // precio realmente cobrado
+  exchanges    Sale[]     @relation("ExchangedItem")
+
+  @@index([lotId])
+  @@index([saleId])
+}
+
+model PriceHistory {
+  id        Int      @id @default(autoincrement())
+  lotId     Int
+  lot       Lot      @relation(fields: [lotId], references: [id])
+  price     Decimal  @db.Decimal(12, 2)
+  changedAt DateTime @default(now())
+
+  @@index([lotId])
+}
+
+// Configuración clave-valor. Valor inicial: suggested_markup_pct = "50".
+model Setting {
+  key   String @id
+  value String
+}

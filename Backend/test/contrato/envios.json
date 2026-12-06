@@ -1,0 +1,347 @@
+[
+  {
+    "id": 1,
+    "ventaId": 120,
+    "codigo": "V-0120",
+    "clienta": "Sofía Martínez",
+    "direccion": "Muñecas 340 · San Miguel de Tucumán",
+    "fecha": "01/12/2026",
+    "fechaISO": "2026-12-01",
+    "estado": "Entregado",
+    "items": [
+      {
+        "id": 10,
+        "varianteId": 601,
+        "producto": "Buzo canguro",
+        "talle": "M",
+        "color": "Gris",
+        "cantidad": 1,
+        "precio": 39000
+      }
+    ],
+    "subtotal": 39000,
+    "descuento": 0,
+    "totalVenta": 39000,
+    "costoEnvio": 3000,
+    "totalAPagar": 42000,
+    "pagado": 39000,
+    "saldo": 0,
+    "aCobrar": 0,
+    "medioPago": "QR",
+    "medios": "QR",
+    "pagos": [
+      {
+        "id": 10,
+        "fecha": "01/12 · 10:15",
+        "monto": 39000,
+        "medioPago": "QR",
+        "concepto": "Pago",
+        "responsable": "Dueña 1"
+      }
+    ],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": "04/12 · 17:40",
+    "entregadoPor": "Dueña 2",
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  },
+  {
+    "id": 2,
+    "ventaId": 121,
+    "codigo": "V-0121",
+    "clienta": "Paula Díaz",
+    "direccion": "Junín 455 · San Miguel de Tucumán",
+    "fecha": "03/12/2026",
+    "fechaISO": "2026-12-03",
+    "estado": "Cancelado",
+    "items": [
+      {
+        "id": 20,
+        "varianteId": 201,
+        "producto": "Jean recto",
+        "talle": "38",
+        "color": "Azul",
+        "cantidad": 1,
+        "precio": 42500
+      }
+    ],
+    "subtotal": 42500,
+    "descuento": 0,
+    "totalVenta": 42500,
+    "costoEnvio": 3000,
+    "totalAPagar": 45500,
+    "pagado": 0,
+    "saldo": 42500,
+    "aCobrar": 0,
+    "medioPago": "Efectivo",
+    "medios": "",
+    "pagos": [],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": null,
+    "entregadoPor": null,
+    "canceladoEn": "03/12 · 12:05",
+    "canceladoPor": "Dueña 2",
+    "motivoCancelacion": "Se arrepintió de la compra."
+  },
+  {
+    "id": 3,
+    "ventaId": 122,
+    "codigo": "V-0122",
+    "clienta": "Julia Romero",
+    "direccion": "Av. Aconquija 2100 · Yerba Buena",
+    "fecha": "04/12/2026",
+    "fechaISO": "2026-12-04",
+    "estado": "Pendiente",
+    "items": [
+      {
+        "id": 30,
+        "varianteId": 102,
+        "producto": "Remera lisa",
+        "talle": "M",
+        "color": "Negro",
+        "cantidad": 1,
+        "precio": 14000
+      },
+      {
+        "id": 31,
+        "varianteId": 602,
+        "producto": "Buzo canguro",
+        "talle": "L",
+        "color": "Gris",
+        "cantidad": 1,
+        "precio": 39000
+      }
+    ],
+    "subtotal": 53000,
+    "descuento": 4000,
+    "totalVenta": 49000,
+    "costoEnvio": 3500,
+    "totalAPagar": 52500,
+    "pagado": 20000,
+    "saldo": 29000,
+    "aCobrar": 32500,
+    "medioPago": "Transferencia",
+    "medios": "Transferencia",
+    "pagos": [
+      {
+        "id": 30,
+        "fecha": "01/12 · 10:15",
+        "monto": 20000,
+        "medioPago": "Transferencia",
+        "concepto": "Seña",
+        "responsable": "Dueña 1"
+      }
+    ],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": null,
+    "entregadoPor": null,
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  },
+  {
+    "id": 4,
+    "ventaId": 123,
+    "codigo": "V-0123",
+    "clienta": "Florencia Paz",
+    "direccion": "Crisóstomo Álvarez 980 · San Miguel de Tucumán",
+    "fecha": "04/12/2026",
+    "fechaISO": "2026-12-04",
+    "estado": "Entregado",
+    "items": [
+      {
+        "id": 40,
+        "varianteId": 501,
+        "producto": "Short de lino",
+        "talle": "M",
+        "color": "Crudo",
+        "cantidad": 1,
+        "precio": 24000
+      }
+    ],
+    "subtotal": 24000,
+    "descuento": 0,
+    "totalVenta": 24000,
+    "costoEnvio": 3000,
+    "totalAPagar": 27000,
+    "pagado": 24000,
+    "saldo": 0,
+    "aCobrar": 0,
+    "medioPago": "Efectivo",
+    "medios": "Efectivo",
+    "pagos": [
+      {
+        "id": 40,
+        "fecha": "04/12 · 17:40",
+        "monto": 24000,
+        "medioPago": "Efectivo",
+        "concepto": "Pago",
+        "responsable": "Dueña 1"
+      }
+    ],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": "04/12 · 17:40",
+    "entregadoPor": "Dueña 1",
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  },
+  {
+    "id": 5,
+    "ventaId": 124,
+    "codigo": "V-0124",
+    "clienta": "Lucía Paz",
+    "direccion": "Av. Mate de Luna 1450, 3° B · San Miguel de Tucumán",
+    "fecha": "07/12/2026",
+    "fechaISO": "2026-12-07",
+    "estado": "Pendiente",
+    "items": [
+      {
+        "id": 50,
+        "varianteId": 103,
+        "producto": "Remera lisa",
+        "talle": "M",
+        "color": "Crudo",
+        "cantidad": 1,
+        "precio": 14000
+      },
+      {
+        "id": 51,
+        "varianteId": 201,
+        "producto": "Jean recto",
+        "talle": "38",
+        "color": "Azul",
+        "cantidad": 1,
+        "precio": 42500
+      },
+      {
+        "id": 52,
+        "varianteId": 601,
+        "producto": "Buzo canguro",
+        "talle": "M",
+        "color": "Gris",
+        "cantidad": 1,
+        "precio": 39000
+      }
+    ],
+    "subtotal": 95500,
+    "descuento": 5000,
+    "totalVenta": 90500,
+    "costoEnvio": 3500,
+    "totalAPagar": 94000,
+    "pagado": 0,
+    "saldo": 90500,
+    "aCobrar": 94000,
+    "medioPago": "Efectivo",
+    "medios": "",
+    "pagos": [],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": null,
+    "entregadoPor": null,
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  },
+  {
+    "id": 6,
+    "ventaId": 125,
+    "codigo": "V-0125",
+    "clienta": "Ana Soria",
+    "direccion": "Lavalle 612 · Yerba Buena",
+    "fecha": "07/12/2026",
+    "fechaISO": "2026-12-07",
+    "estado": "Pendiente",
+    "items": [
+      {
+        "id": 60,
+        "varianteId": 101,
+        "producto": "Remera lisa",
+        "talle": "S",
+        "color": "Negro",
+        "cantidad": 2,
+        "precio": 14000
+      }
+    ],
+    "subtotal": 28000,
+    "descuento": 0,
+    "totalVenta": 28000,
+    "costoEnvio": 2800,
+    "totalAPagar": 30800,
+    "pagado": 10000,
+    "saldo": 18000,
+    "aCobrar": 20800,
+    "medioPago": "Efectivo",
+    "medios": "Efectivo",
+    "pagos": [
+      {
+        "id": 60,
+        "fecha": "02/12 · 16:20",
+        "monto": 10000,
+        "medioPago": "Efectivo",
+        "concepto": "Seña",
+        "responsable": "Dueña 1"
+      }
+    ],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": null,
+    "entregadoPor": null,
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  },
+  {
+    "id": 7,
+    "ventaId": 126,
+    "codigo": "V-0126",
+    "clienta": "Martina Gómez",
+    "direccion": "Santiago del Estero 760 · San Miguel de Tucumán",
+    "fecha": "15/12/2026",
+    "fechaISO": "2026-12-15",
+    "estado": "Pendiente",
+    "items": [
+      {
+        "id": 70,
+        "varianteId": 402,
+        "producto": "Vestido midi",
+        "talle": "M",
+        "color": "Verde",
+        "cantidad": 1,
+        "precio": 36000
+      }
+    ],
+    "subtotal": 36000,
+    "descuento": 3000,
+    "totalVenta": 33000,
+    "costoEnvio": 3000,
+    "totalAPagar": 36000,
+    "pagado": 33000,
+    "saldo": 0,
+    "aCobrar": 3000,
+    "medioPago": "Tarjeta",
+    "medios": "Tarjeta",
+    "pagos": [
+      {
+        "id": 70,
+        "fecha": "03/12 · 11:00",
+        "monto": 33000,
+        "medioPago": "Tarjeta",
+        "concepto": "Pago",
+        "responsable": "Dueña 1"
+      }
+    ],
+    "responsable": "Dueña 1",
+    "registradoEn": "01/12 · 10:15",
+    "entregadoEn": null,
+    "entregadoPor": null,
+    "canceladoEn": null,
+    "canceladoPor": null,
+    "motivoCancelacion": ""
+  }
+]

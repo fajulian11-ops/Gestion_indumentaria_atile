@@ -1,0 +1,112 @@
+{
+  "indicadores": [
+    {
+      "etiqueta": "Ventas del período",
+      "valor": 1420000,
+      "formato": "pesos"
+    },
+    {
+      "etiqueta": "Gasto en compras y encomiendas",
+      "valor": 780000,
+      "formato": "pesos",
+      "detalle": "encomiendas: $ 36.000"
+    },
+    {
+      "etiqueta": "Ganancia real estimada",
+      "valor": 410000,
+      "formato": "pesos",
+      "detalle": "una vez recuperada la inversión de cada lote",
+      "destacado": true
+    },
+    {
+      "etiqueta": "Valor del inventario",
+      "valor": 2960000,
+      "formato": "pesos",
+      "detalle": "a costo real"
+    },
+    {
+      "etiqueta": "Monto de envíos",
+      "valor": 14300,
+      "formato": "pesos",
+      "detalle": "5 envíos · cobrado a las clientas, solo informativo"
+    }
+  ],
+  "ventasPorMes": [
+    {
+      "mes": "Jun",
+      "monto": 900000,
+      "actual": false
+    },
+    {
+      "mes": "Jul",
+      "monto": 1100000,
+      "actual": false
+    },
+    {
+      "mes": "Ago",
+      "monto": 1000000,
+      "actual": false
+    },
+    {
+      "mes": "Sep",
+      "monto": 1300000,
+      "actual": false
+    },
+    {
+      "mes": "Oct",
+      "monto": 1600000,
+      "actual": false
+    },
+    {
+      "mes": "Nov",
+      "monto": 1420000,
+      "actual": true
+    }
+  ],
+  "masVendidos": [
+    {
+      "etiqueta": "Remera lisa",
+      "unidades": 46
+    },
+    {
+      "etiqueta": "Jean recto",
+      "unidades": 35
+    },
+    {
+      "etiqueta": "Buzo canguro",
+      "unidades": 28
+    },
+    {
+      "etiqueta": "Vestido midi",
+      "unidades": 22
+    },
+    {
+      "etiqueta": "Campera liviana",
+      "unidades": 15
+    }
+  ],
+  "gastos": [
+    {
+      "etiqueta": "Compras de mercadería",
+      "monto": 744000
+    },
+    {
+      "etiqueta": "Encomiendas",
+      "monto": 36000
+    }
+  ],
+  "mediosDePago": [
+    {
+      "etiqueta": "Efectivo",
+      "monto": 738400
+    },
+    {
+      "etiqueta": "Transferencia",
+      "monto": 468600
+    },
+    {
+      "etiqueta": "Tarjeta",
+      "monto": 213000
+    }
+  ]
+}

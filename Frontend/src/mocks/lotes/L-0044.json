@@ -1,0 +1,28 @@
+{
+  "id": "L-0044",
+  "fecha": "29/10",
+  "producto": "Jean recto",
+  "talle": "38",
+  "color": "Azul",
+  "proveedor": "Textil Norte",
+  "cantidad": 10,
+  "mayorista": 19000,
+  "gastosPorUnidad": 380,
+  "costoReal": 19380,
+  "quedan": 9,
+  "inversion": 193800,
+  "recaudado": 42500,
+  "ganancia": 0,
+  "recuperadoEn": null,
+  "responsable": "Dueña 2",
+  "ventas": [
+    {
+      "fecha": "17/11 · 10:15",
+      "codigoVenta": "V-0111",
+      "cantidad": 1,
+      "importe": 42500,
+      "responsable": "Dueña 1"
+    }
+  ],
+  "devoluciones": []
+}

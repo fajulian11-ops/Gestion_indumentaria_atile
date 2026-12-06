@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remeras",
+    "usos": 1
+  },
+  {
+    "id": 2,
+    "nombre": "Pantalones",
+    "usos": 1
+  },
+  {
+    "id": 3,
+    "nombre": "Abrigos",
+    "usos": 1
+  },
+  {
+    "id": 4,
+    "nombre": "Vestidos",
+    "usos": 1
+  },
+  {
+    "id": 5,
+    "nombre": "Shorts",
+    "usos": 1
+  },
+  {
+    "id": 6,
+    "nombre": "Buzos",
+    "usos": 1
+  },
+  {
+    "id": 7,
+    "nombre": "Faldas",
+    "usos": 1
+  }
+]
